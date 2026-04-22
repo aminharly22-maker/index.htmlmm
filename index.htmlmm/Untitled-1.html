@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أعمالي ومشاريعي | Mohamed Amin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap');
+        body { font-family: 'Tajawal', sans-serif; }
+    </style>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-50 selection:bg-orange-500/30 py-12 px-4 sm:px-6">
+
+    <div class="max-w-3xl mx-auto">
+        
+        <!-- Header -->
+        <div class="flex flex-col sm:flex-row items-center justify-between mb-12 gap-6">
+            <h1 class="text-3xl sm:text-4xl font-black text-white text-center sm:text-right">
+                أعمالي <span class="text-orange-500">ومشاريعي</span>
+            </h1>
+            
+            <!-- تم تعديل الرابط هنا ليعود إلى home.html -->
+            <a href="home.html" class="inline-flex items-center gap-2 py-2.5 px-6 border border-slate-700 bg-slate-900/80 text-slate-300 rounded-full text-sm sm:text-base font-bold transition-all duration-300 hover:bg-slate-800 hover:text-white hover:border-slate-500 w-full sm:w-auto justify-center shadow-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                العودة للرئيسية
+            </a>
+        </div>
+
+        <!-- Video List -->
+        <div class="flex flex-col gap-12">
+            
+            <!-- Video 1 -->
+            <div class="bg-slate-900/50 rounded-3xl shadow-2xl overflow-hidden flex flex-col border border-slate-800/60 hover:border-orange-500/40 transition-all duration-500 group">
+                <div class="aspect-video bg-black relative border-b border-slate-800/60 group-hover:border-orange-500/40 transition-colors duration-500">
+                    <!-- تم تعديل الصيغة هنا إلى mp4 لكي يعمل الفيديو -->
+                    <video controls class="w-full h-full object-cover" src="vidio.mp4.mp4" poster="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"></video>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent pointer-events-none"></div>
+                </div>
+                <div class="p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 bg-slate-900/80 backdrop-blur-sm">
+                    <div class="flex items-center gap-4 w-full sm:w-auto">
+                        <div class="w-12 h-12 rounded-full bg-orange-500/10 flex items-center justify-center border border-orange-500/20 shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-orange-500"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white group-hover:text-orange-400 transition-colors text-right w-full">مشروع المونتاج الأول</h3>
+                    </div>
+                    <!-- تم تعديل الزر ليذهب إلى الواتساب مباشرة -->
+                    <a href="https://wa.me/212784137472" target="_blank" class="py-3.5 px-8 bg-orange-500 hover:bg-orange-600 text-white rounded-xl font-bold transition-all duration-300 shadow-[0_0_20px_rgba(249,115,22,0.2)] hover:shadow-[0_0_30px_rgba(249,115,22,0.4)] hover:-translate-y-1 w-full sm:w-auto flex items-center justify-center gap-2 shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        créer un c lien
+                    </a>
+                </div>
+            </div>
+
+            <!-- Video 2 -->
+            <div class="bg-slate-900/50 rounded-3xl shadow-2xl overflow-hidden flex flex-col border border-slate-800/60 hover:border-orange-500/40 transition-all duration-500 group">
+                <div class="aspect-video bg-black relative border-b border-slate-800/60 group-hover:border-orange-500/40 transition-colors duration-500">
+                    <!-- تم تعديل الصيغة هنا إلى mp4 -->
+                    <video controls class="w-full h-full object-cover" src="vidio2.mp4.mp4" poster="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"></video>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent pointer-events-none"></div>
+                </div>
+                <div class="p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 bg-slate-900/80 backdrop-blur-sm">
+                    <div class="flex items-center gap-4 w-full sm:w-auto">
+                        <div class="w-12 h-12 rounded-full bg-orange-500/10 flex items-center justify-center border border-orange-500/20 shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-orange-500"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white group-hover:text-orange-400 transition-colors text-right w-full">مشروع المونتاج الثاني</h3>
+                    </div>
+                    <!-- تم تعديل الزر ليذهب إلى الواتساب مباشرة -->
+                    <a href="https://wa.me/212784137472" target="_blank" class="py-3.5 px-8 bg-orange-500 hover:bg-orange-600 text-white rounded-xl font-bold transition-all duration-300 shadow-[0_0_20px_rgba(249,115,22,0.2)] hover:shadow-[0_0_30px_rgba(249,115,22,0.4)] hover:-translate-y-1 w-full sm:w-auto flex items-center justify-center gap-2 shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        créer un c lien
+                    </a>
+                </div>
+            </div>
+
+            <!-- Video 3 -->
+            <div class="bg-slate-900/50 rounded-3xl shadow-2xl overflow-hidden flex flex-col border border-slate-800/60 hover:border-orange-500/40 transition-all duration-500 group">
+                <div class="aspect-video bg-black relative border-b border-slate-800/60 group-hover:border-orange-500/40 transition-colors duration-500">
+                    <!-- تم تعديل الصيغة هنا إلى mp4 -->
+                    <video controls class="w-full h-full object-cover" src="vidio3.mp4.mp4" poster="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"></video>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent pointer-events-none"></div>
+                </div>
+                <div class="p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 bg-slate-900/80 backdrop-blur-sm">
+                    <div class="flex items-center gap-4 w-full sm:w-auto">
+                        <div class="w-12 h-12 rounded-full bg-orange-500/10 flex items-center justify-center border border-orange-500/20 shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-orange-500"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white group-hover:text-orange-400 transition-colors text-right w-full">مشروع المونتاج الثالث</h3>
+                    </div>
+                    <!-- تم تعديل الزر ليذهب إلى الواتساب مباشرة -->
+                    <a href="https://wa.me/212784137472" target="_blank" class="py-3.5 px-8 bg-orange-500 hover:bg-orange-600 text-white rounded-xl font-bold transition-all duration-300 shadow-[0_0_20px_rgba(249,115,22,0.2)] hover:shadow-[0_0_30px_rgba(249,115,22,0.4)] hover:-translate-y-1 w-full sm:w-auto flex items-center justify-center gap-2 shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        créer un c lien
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
